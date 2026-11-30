@@ -4,17 +4,15 @@ The central portfolio for the **SP Siam Ahmed Projects** collection: 30 free web
 projects — study tools, online utilities and business apps — built with plain
 **HTML5 + CSS3 + Vanilla JavaScript**, running entirely in the browser.
 
-- Live site (once published): https://spiamahmed69.github.io/sp-siam-ahmed-projects/
+- Live site: https://spiamahmed69.github.io/sp-siam-ahmed-projects/
 - GitHub: https://github.com/spiamahmed69/sp-siam-ahmed-projects
 - Developer: **SP Siam Ahmed** — Full Stack Web Developer, CEO Nlith Agency
 - Project by Nlith Agency — https://nlith-agency.netlify.app/
 
 ## Status — honest, as of 2026-11-30
 
-**10 projects are live** and verified. The other **20 are built locally and are
-being published one by one**; each card on the portfolio says honestly whether
-its project is live or coming soon, and no live link is shown until the project
-is genuinely live.
+**All 30 projects are live** and verified. Every card on the portfolio links
+to its live demo, and the live site lists all thirty as live.
 
 | # | Project | Status |
 |---|---------|--------|
@@ -28,26 +26,26 @@ is genuinely live.
 | 8 | SP Citation Maker | Live |
 | 9 | SP QR Studio | Live |
 | 10 | SP Image Compressor | Live |
-| 11 | SP Password Studio | Coming soon |
-| 12 | SP Text Studio | Coming soon |
-| 13 | SP Color Studio | Coming soon |
-| 14 | SP Photo Collage | Coming soon |
-| 15 | SP Business Card | Coming soon |
-| 16 | SP Screenshot Studio | Coming soon |
-| 17 | SP Audio Studio | Coming soon |
-| 18 | SP Barcode Generator | Coming soon |
-| 19 | SP Invoice Maker | Coming soon |
-| 20 | SP Stock Manager | Coming soon |
-| 21 | SP Expense Manager | Coming soon |
-| 22 | SP Project Board | Coming soon |
-| 23 | SP Quotation Maker | Coming soon |
-| 24 | SP Employee Desk | Coming soon |
-| 25 | SP JSON Studio | Coming soon |
-| 26 | SP Regex Tester | Coming soon |
-| 27 | SP Code Playground | Coming soon |
-| 28 | SP Responsive Preview | Coming soon |
-| 29 | SP Website Mockup | Coming soon |
-| 30 | SP SVG Studio | Coming soon |
+| 11 | SP Password Studio | Live |
+| 12 | SP Text Studio | Live |
+| 13 | SP Color Studio | Live |
+| 14 | SP Photo Collage | Live |
+| 15 | SP Business Card | Live |
+| 16 | SP Screenshot Studio | Live |
+| 17 | SP Audio Studio | Live |
+| 18 | SP Barcode Generator | Live |
+| 19 | SP Invoice Maker | Live |
+| 20 | SP Stock Manager | Live |
+| 21 | SP Expense Manager | Live |
+| 22 | SP Project Board | Live |
+| 23 | SP Quotation Maker | Live |
+| 24 | SP Employee Desk | Live |
+| 25 | SP JSON Studio | Live |
+| 26 | SP Regex Tester | Live |
+| 27 | SP Code Playground | Live |
+| 28 | SP Responsive Preview | Live |
+| 29 | SP Website Mockup | Live |
+| 30 | SP SVG Studio | Live |
 
 ## How the portfolio works
 
@@ -56,8 +54,7 @@ is genuinely live.
 - Search box filters cards by name or topic in real time; category filter
   buttons filter by the four groups; the “Live only” toggle shows only live
   projects. The result count (“Showing X of 30 projects”) updates live.
-- Live cards show an “Open live demo” link plus a GitHub link. Coming-soon
-  cards show a GitHub link only and the note “Built — publishing shortly.”
+- Every live card shows an “Open live demo” link plus a GitHub link.
 
 ## Updating a project's status
 
