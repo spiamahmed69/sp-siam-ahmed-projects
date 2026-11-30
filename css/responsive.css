@@ -1,0 +1,37 @@
+/* SP Siam Ahmed Projects — responsive rules. No horizontal overflow at any width. */
+
+@media (max-width: 1020px) {
+  .card-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero h1 { font-size: 42px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  .header-inner { gap: 12px; padding: 10px 16px; }
+  .main-nav { margin-left: 0; width: 100%; }
+  .main-nav a { padding: 7px 9px; font-size: 14.5px; }
+  .hero { padding: 44px 0 40px; }
+  .hero h1 { font-size: 33px; }
+  .lead { font-size: 17px; }
+  .hero-stats li { min-width: 0; flex: 1 1 40%; padding: 12px 14px; }
+  .hero-stats b { font-size: 25px; }
+  .wrap { padding: 0 16px; }
+  section.page-section { padding: 34px 0; }
+  section.page-section h2 { font-size: 26px; }
+  .card-grid { grid-template-columns: 1fr; }
+  .intro-card { padding: 22px 20px; }
+  .intro-avatar { width: 68px; height: 68px; flex-basis: 68px; font-size: 27px; }
+  .page-head h1 { font-size: 31px; }
+  .page-head p { font-size: 16.5px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 24px; padding: 34px 0 20px; }
+  .search-row { flex-direction: column; align-items: stretch; }
+  .toggle { align-self: flex-start; }
+}
+
+@media (max-width: 380px) {
+  .hero h1 { font-size: 29px; }
+  .brand b { font-size: 18px; }
+  .btn { padding: 8px 12px; font-size: 14px; }
+  .card { padding: 16px 18px; }
+}
